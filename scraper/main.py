@@ -17,6 +17,8 @@ from scraper.storage import DEFAULT_OUTPUT, build_report, save_json
 from scraper.url_loader import load_urls
 
 
+import utils.transport
+import utils.session
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Async web scraper")
     parser.add_argument(
